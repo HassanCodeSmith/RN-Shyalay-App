@@ -1,0 +1,103 @@
+{
+  "colors": {
+    "black": "#262221",
+    "grey": "#9A9998",
+    "greyLight": "#DCDDE3",
+    "greyText": "#848286",
+    "danger": "#FF3F3F",
+    "success": "#04B81F",
+    "blue": "#3F58FF",
+    "white": "#FFFFFF"
+  },
+
+  "typography": {
+    "heading": {
+      "fontFamily": "PlusJakartaSans-Bold",
+      "fontWeight": "bold"
+    },
+    "subheading": {
+      "fontFamily": "PlusJakartaSans-SemiBold",
+      "fontWeight": "600"
+    },
+    "body": {
+      "fontFamily": "PlusJakartaSans-Regular",
+      "fontWeight": "normal"
+    },
+    "caption": {
+      "fontFamily": "PlusJakartaSans-Light",
+      "fontWeight": "300"
+    },
+    "medium": {
+      "fontFamily": "PlusJakartaSans-Medium",
+      "fontWeight": "500"
+    }
+  },
+
+  "fontWeight": {
+    "200": {
+      "fontFamily": "PlusJakartaSans-ExtraLight"
+    },
+    "300": {
+      "fontFamily": "PlusJakartaSans-Light"
+    },
+    "400": {
+      "fontFamily": "PlusJakartaSans-Regular"
+    },
+    "500": {
+      "fontFamily": "PlusJakartaSans-Medium"
+    },
+    "600": {
+      "fontFamily": "PlusJakartaSans-SemiBold"
+    },
+    "700": {
+      "fontFamily": "PlusJakartaSans-Bold"
+    },
+    "800": {
+      "fontFamily": "PlusJakartaSans-ExtraBold"
+    }
+  },
+
+  "borders": {
+    "miniRadius": 4,
+    "regularRadius": 5,
+    "normalRadius": 8,
+    "fullRadius": 10,
+    "largeRadius": 20,
+    "extraLargeRadius": 30,
+    "width": 1
+  },
+  "shadows": {
+    "small": {
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "width": 0,
+        "height": 2
+      },
+      "shadowOpacity": 0.2,
+      "shadowRadius": 2
+    },
+    "medium": {
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "width": 0,
+        "height": 4
+      },
+      "shadowOpacity": 0.3,
+      "shadowRadius": 4
+    },
+    "large": {
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "width": 0,
+        "height": 6
+      },
+      "shadowOpacity": 0.4,
+      "shadowRadius": 6
+    }
+  },
+  "elevation": {
+    "small": 2,
+    "medium": 4,
+    "large": 6
+  }
+}
